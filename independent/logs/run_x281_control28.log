@@ -1,0 +1,15 @@
+../witnesses/r5_31_glued_n1151.hex: n=1151 edges=161447 simple symmetric OK
+leading 1128-block equals X(281,4,{0}) entry by entry: OK
+  matrix [1 1;0 1] automorphism: 1
+  matrix [1 0;1 1] automorphism: 1
+  matrix [0 1;280 0] automorphism: 1
+  matrix [81 0;0 1] automorphism: 1
+  matrix [3 0;0 94] automorphism: 1
+  matrix [3 0;0 3] automorphism: 0 (not used)
+  non-edges 477144 fall into 5 orbits: 158484 158484 158484 1128 564
+    stabiliser gens 3, level-2 orbits searched: 140 (19.0s)
+    target 28, orbit 0, rep (4,2), |common non-nbrs|=634: found=1 (19.0s)
+    explicit independent 28-set re-checked: 1
+  independent 28-set in G: 1 (142215110 nodes)
+RESULT FAIL
+exit 1

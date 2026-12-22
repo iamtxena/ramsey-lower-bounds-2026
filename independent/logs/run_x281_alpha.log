@@ -1,0 +1,38 @@
+../witnesses/r5_31_glued_n1151.hex: n=1151 edges=161447 simple symmetric OK
+leading 1128-block equals X(281,4,{0}) entry by entry: OK
+  matrix [1 1;0 1] automorphism: 1
+  matrix [1 0;1 1] automorphism: 1
+  matrix [0 1;280 0] automorphism: 1
+  matrix [81 0;0 1] automorphism: 1
+  matrix [3 0;0 94] automorphism: 1
+  matrix [3 0;0 3] automorphism: 0 (not used)
+  non-edges 477144 fall into 5 orbits: 564 1128 158484 158484 158484
+    .. orbit 0.0 12605/54820 tasks 30s
+    stabiliser gens 3, level-2 orbits searched: 281 281 1 1 (39.4s)
+    target 29, orbit 0, rep (2,0), |common non-nbrs|=564: found=0 (39.4s)
+    .. orbit 1.0 4672/55270 tasks 30s
+    .. orbit 1.0 14884/55270 tasks 60s
+    stabiliser gens 3, level-2 orbits searched: 281 281 (75.7s)
+    target 29, orbit 1, rep (1,0), |common non-nbrs|=562: found=0 (115.1s)
+    .. orbit 2.0 1251/68680 tasks 30s
+    .. orbit 2.0 2748/68680 tasks 60s
+    .. orbit 2.0 4559/68680 tasks 91s
+    .. orbit 2.0 6354/68680 tasks 121s
+    .. orbit 2.0 8446/68680 tasks 151s
+    .. orbit 2.0 11021/68680 tasks 181s
+    .. orbit 2.0 13867/68680 tasks 211s
+    .. orbit 2.0 17193/68680 tasks 241s
+    .. orbit 2.0 21689/68680 tasks 271s
+    .. orbit 2.0 29343/68680 tasks 301s
+    stabiliser gens 3, level-2 orbits searched: 140 140 140 70 70 70 (330.7s)
+    target 29, orbit 2, rep (4,2), |common non-nbrs|=630: found=0 (445.8s)
+    stabiliser gens 3, level-2 orbits searched: 140 70 70 (0.0s)
+    target 29, orbit 3, rep (4,1), |common non-nbrs|=280: found=0 (445.8s)
+    stabiliser gens 3, level-2 orbits searched: 70 (0.0s)
+    target 29, orbit 4, rep (4,3), |common non-nbrs|=70: found=0 (445.8s)
+  independent 29-set in G: 0 (3312909107 nodes)
+RESULT PASS
+
+real	7m25.828s
+user	88m12.088s
+sys	0m0.282s

@@ -1,0 +1,5 @@
+../witnesses/r5_31_glued_n1151.hex: n=1151 edges=161447 simple symmetric OK
+[whole graph, no symmetry] K5 present: 0  (0.1s, 1559624 nodes)
+  control K4 found: 1 verified: 1
+leading 1128-block equals X(281,4,{0}) entry by entry: OK
+RESULT PASS

@@ -1,0 +1,29 @@
+../witnesses/r7_27_glued_n1879.hex: n=1879 edges=574235 simple symmetric OK
+[whole graph, no symmetry] K7 present: 0  (6.4s, 137188068 nodes)
+  control K6 found: 1 verified: 1
+leading 1842-block equals X(613,3,{0}) entry by entry: OK
+  matrix [1 1;0 1] automorphism: 1
+  matrix [1 0;1 1] automorphism: 1
+  matrix [0 1;612 0] automorphism: 1
+  matrix [8 0;0 1] automorphism: 1
+  matrix [2 0;0 307] automorphism: 1
+  matrix [2 0;0 2] automorphism: 0 (not used)
+  non-edges 1130988 fall into 3 orbits: 1842 564573 564573
+    stabiliser gens 3, level-2 orbits searched: 613 1 (1.6s)
+    target 24, orbit 0, rep (1,0), |common non-nbrs|=614: found=0 (1.6s)
+    stabiliser gens 3, level-2 orbits searched: 408 (0.0s)
+    target 24, orbit 1, rep (3,1), |common non-nbrs|=816: found=1 (1.6s)
+    explicit independent 24-set re-checked: 1
+  independent 24-set in G: 1 (18051012 nodes)
+    stabiliser gens 3, level-2 orbits searched: 613 1 (1.1s)
+    target 25, orbit 0, rep (1,0), |common non-nbrs|=614: found=0 (1.1s)
+    stabiliser gens 3, level-2 orbits searched: 408 204 204 (6.9s)
+    target 25, orbit 1, rep (3,1), |common non-nbrs|=816: found=0 (8.0s)
+    stabiliser gens 3, level-2 orbits searched: 204 (0.0s)
+    target 25, orbit 2, rep (3,2), |common non-nbrs|=204: found=0 (8.0s)
+  independent 25-set in G: 0 (66987277 nodes)
+RESULT PASS
+
+real	0m16.450s
+user	3m7.814s
+sys	0m0.359s

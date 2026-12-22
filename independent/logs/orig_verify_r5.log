@@ -1,0 +1,4 @@
+R(5,31) glue: |M|=10, K4s of M=7, split condition (each K4 of M 2+2): True, n(F)=1151, no K5: True, control K4: True, file ok: True => (given alpha(X(281,4,{0}))<=28 from ramsey-lift2, alpha(H)<=2 checked) R(5,31)>=1152: True
+exit 0
+R(5,32) glue: |M|=13, K4s of M=6, split condition (each K4 of M 2+2): True, n(F)=1165, no K5: True, control K4: True, file ok: True => (given alpha(X(281,4,{0}))<=28 from ramsey-lift2, alpha(H)<=3 checked) R(5,32)>=1166: True
+exit 0

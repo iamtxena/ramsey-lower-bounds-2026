@@ -1,0 +1,18 @@
+cc: warning: ‘-mcpu=’ is deprecated; use ‘-mtune=’ or ‘-march=’ instead
+  [2s] graph built
+  [3s] labels checked
+  r7_25_n1842 colour 1 label 2: |N|=204, 4 level-2 generators, 1 orbits
+  r7_25_n1842 colour 0 label 0: |N|=614, 3 level-2 generators, 2 orbits
+  r7_25_n1842 colour 0 label 3: |N|=816, 4 level-2 generators, 4 orbits
+  r7_25_n1842 colour 0 label 4: |N|=204, 4 level-2 generators, 1 orbits
+  [20s] searches done
+  r7_25_n1842c colour 1 label 2: |N|=204, 4 level-2 generators, 1 orbits
+  r7_25_n1842c colour 0 label 0: |N|=614, 3 level-2 generators, 2 orbits
+  r7_25_n1842c colour 0 label 3: |N|=816, 4 level-2 generators, 4 orbits
+  r7_25_n1842c colour 0 label 4: |N|=204, 4 level-2 generators, 1 orbits
+n=1842 degree=613 no K7: True no independent 25-set: True file ok: True controls: True labels invariant: True => R(7,25)>=1843: True
+GLUED: |M|=15, n=1879, no K7 (all 1879 roots): True control K6 found: True file ok: True => R(7,27)>=1880: True
+
+real	0m44.964s
+user	2m29.101s
+sys	0m0.317s

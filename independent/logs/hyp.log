@@ -1,0 +1,33 @@
+glue_7_27: k=7 s=25 t=3 n(F)=1879
+  ok   H_nonedges equals quoted McKay graph6 string
+  ok   string is line 13 of r37_22.g6
+  ok   H is a (7,3)-graph on 22 vertices
+  ok   n(F) = n(G)+n(H)+n(M) = 1842+22+15
+  ok   M: both embeddings injective
+  ok   M induced in G and in H (same edges)
+  ok   W1, W2 nonempty, partition V(M): sizes 13,2
+  ok   no K6 in M[W1+v] for v in W2
+  ok   no K6 in M[W2+v] for v in W1
+  ok   stored F equals the graph F of the proof of Theorem 3, all 1766260 pairs
+  ok   arithmetic: R(7,27) >= 1880
+glue_5_31: k=5 s=29 t=3 n(F)=1151
+  ok   H is a (5,3)-graph on 13 vertices
+  ok   n(F) = n(G)+n(H)+n(M) = 1128+13+10
+  ok   M: both embeddings injective
+  ok   M induced in G and in H (same edges)
+  ok   W1, W2 nonempty, partition V(M): sizes 6,4
+  ok   no K4 in M[W1+v] for v in W2
+  ok   no K4 in M[W2+v] for v in W1
+  ok   stored F equals the graph F of the proof of Theorem 3, all 662976 pairs
+  ok   arithmetic: R(5,31) >= 1152
+glue_5_32: k=5 s=29 t=4 n(F)=1165
+  ok   H is a (5,4)-graph on 24 vertices
+  ok   n(F) = n(G)+n(H)+n(M) = 1128+24+13
+  ok   M: both embeddings injective
+  ok   M induced in G and in H (same edges)
+  ok   W1, W2 nonempty, partition V(M): sizes 8,5
+  ok   no K4 in M[W1+v] for v in W2
+  ok   no K4 in M[W2+v] for v in W1
+  ok   stored F equals the graph F of the proof of Theorem 3, all 679195 pairs
+  ok   arithmetic: R(5,32) >= 1166
+HYPOTHESES PASS (alpha(G) checked separately)

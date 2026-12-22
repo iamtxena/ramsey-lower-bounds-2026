@@ -1,0 +1,38 @@
+../witnesses/r7_27_glued_n1879.hex: n=1879 edges=574235 simple symmetric OK
+[whole graph, no symmetry] K7 present: 0  (6.3s, 138313746 nodes)
+  control K6 found: 1 verified: 1
+leading 1842-block equals X(613,3,{0}) entry by entry: OK
+  matrix [1 1;0 1] automorphism: 1
+  matrix [1 0;1 1] automorphism: 1
+  matrix [0 1;612 0] automorphism: 1
+  matrix [8 0;0 1] automorphism: 1
+  matrix [2 0;0 307] automorphism: 1
+  matrix [2 0;0 2] automorphism: 0 (not used)
+  non-edges 1130988 fall into 3 orbits: 1842 564573 564573
+    .. orbit 0 2691/110420 tasks 30s
+    .. orbit 0 6066/110420 tasks 60s
+    .. orbit 0 10087/110420 tasks 90s
+    .. orbit 0 15032/110420 tasks 120s
+    .. orbit 0 21233/110420 tasks 150s
+    .. orbit 0 29566/110420 tasks 180s
+    .. orbit 0 43627/110420 tasks 210s
+    target 24, orbit 0, rep (1,0), |common non-nbrs|=614: found=0 (233.1s)
+    target 24, orbit 1, rep (3,1), |common non-nbrs|=816: found=1 (233.3s)
+    explicit independent 24-set re-checked: 1
+  independent 24-set in G: 1 (1007477892 nodes)
+    .. orbit 0 4190/109622 tasks 30s
+    .. orbit 0 10008/109622 tasks 60s
+    .. orbit 0 17466/109622 tasks 90s
+    .. orbit 0 29058/109622 tasks 120s
+    .. orbit 0 55115/109622 tasks 150s
+    target 25, orbit 0, rep (1,0), |common non-nbrs|=614: found=0 (156.7s)
+    .. orbit 1 1037/200184 tasks 30s
+    .. orbit 1 2098/200184 tasks 60s
+    .. orbit 1 3564/200184 tasks 90s
+    .. orbit 1 4644/200184 tasks 120s
+    .. orbit 1 6119/200184 tasks 151s
+    .. orbit 1 7606/200184 tasks 181s
+
+real	10m0.016s
+user	118m33.472s
+sys	0m0.675s
